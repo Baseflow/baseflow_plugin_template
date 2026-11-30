@@ -12,12 +12,13 @@ class InfoPage extends StatelessWidget {
     String pubDevUrl,
   ) {
     return ExamplePage(
-        Icons.info_outline,
-        (context) => InfoPage._(
-              pluginName: pluginName,
-              githubUrl: githubUrl,
-              pubDevUrl: pubDevUrl,
-            ));
+      Icons.info_outline,
+      (context) => InfoPage._(
+        pluginName: pluginName,
+        githubUrl: githubUrl,
+        pubDevUrl: pubDevUrl,
+      ),
+    );
   }
 
   final String pluginName;
@@ -44,14 +45,14 @@ class InfoPage extends StatelessWidget {
               children: <Widget>[
                 Align(
                   alignment: Alignment.centerLeft,
-                  child: Image.asset('assets/poweredByBaseflow.png',
-                      width: 250,
-                      alignment: Alignment.centerLeft,
-                      package: 'baseflow_plugin_template'),
+                  child: Image.asset(
+                    'assets/poweredByBaseflow.png',
+                    width: 250,
+                    alignment: Alignment.centerLeft,
+                    package: 'baseflow_plugin_template',
+                  ),
                 ),
-                const Padding(
-                  padding: EdgeInsets.symmetric(vertical: 24),
-                ),
+                const Padding(padding: EdgeInsets.symmetric(vertical: 24)),
                 Text(
                   'This app showcases the possibilities of the $pluginName '
                   'plugin, powered by Baseflow. '
@@ -61,27 +62,15 @@ class InfoPage extends StatelessWidget {
                   'apps? Contact us at hello@baseflow.com',
                   style: Theme.of(context).textTheme.bodyLarge,
                 ),
-                const Padding(
-                  padding: EdgeInsets.symmetric(vertical: 8),
-                ),
-                _launcherRaisedButton(
-                  'Find us on Github',
-                  githubUrl,
-                  context,
-                ),
-                _launcherRaisedButton(
-                  'Find us on pub.dev',
-                  pubDevUrl,
-                  context,
-                ),
+                const Padding(padding: EdgeInsets.symmetric(vertical: 8)),
+                _launcherRaisedButton('Find us on Github', githubUrl, context),
+                _launcherRaisedButton('Find us on pub.dev', pubDevUrl, context),
                 _launcherRaisedButton(
                   'Visit baseflow.com',
                   baseflowUrl,
                   context,
                 ),
-                const Padding(
-                  padding: EdgeInsets.only(bottom: 30),
-                ),
+                const Padding(padding: EdgeInsets.only(bottom: 30)),
               ],
             ),
           ),

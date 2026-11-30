@@ -36,8 +36,11 @@ class _AppHomeState extends State<AppHome> {
         backgroundColor: Theme.of(context).bottomAppBarTheme.color,
         actions: _currentPage == 0 ? widget.appBarActions : null,
         title: Center(
-          child: Image.asset('assets/logo.png',
-              width: 140, package: 'baseflow_plugin_template'),
+          child: Image.asset(
+            'assets/logo.png',
+            width: 140,
+            package: 'baseflow_plugin_template',
+          ),
         ),
       ),
       backgroundColor: Theme.of(context).bottomAppBarTheme.color,
@@ -78,8 +81,11 @@ class _AppHomeState extends State<AppHome> {
   }
 
   void _animateToPage(int page) {
-    _pageController.animateToPage(page,
-        duration: const Duration(milliseconds: 200), curve: Curves.linear);
+    _pageController.animateToPage(
+      page,
+      duration: const Duration(milliseconds: 200),
+      curve: Curves.linear,
+    );
   }
 
   Color _bottomAppBarIconColor(int page) {
