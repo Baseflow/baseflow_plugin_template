@@ -1,15 +1,16 @@
 name: baseflow_plugin_template
 description: A template for plugin examples
-version: 2.2.1
+version: 3.0.0
 repository: https://github.com/Baseflow/baseflow_plugin_template
 
 environment:
-  sdk: ^3.0.0
-  flutter: '>=3.19.0'
+  sdk: ^3.12.0
+  flutter: ">=3.44.0"
 
 dependencies:
   flutter:
     sdk: flutter
+  material_ui: ^1.0.0
   url_launcher: ^6.3.0
 
 dev_dependencies:

@@ -1,6 +1,6 @@
 import 'package:baseflow_plugin_template/src/info_page.dart';
 import 'package:baseflow_plugin_template/src/page.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import 'home.dart';
 

@@ -1,3 +1,8 @@
+## 3.0.0
+
+- **BREAKING CHANGE**: Migrates from `package:flutter/material.dart` to the `material_ui` package (`package:material_ui/material_ui.dart`). `BaseflowPluginExample` now builds a `material_ui` `MaterialApp`, so example pages built with `material_ui` widgets (such as `TextField` and `DropdownMenu`) find their `MaterialLocalizations`. Public types such as the `MaterialColor` returned by `BaseflowPluginExample.createMaterialColor` now come from `material_ui`; examples should import `package:material_ui/material_ui.dart` instead of `package:flutter/material.dart`.
+- Raises the minimum SDK to Dart 3.12.0 and Flutter 3.44.0.
+
 ## 2.2.1
 
 - Fixes complile error on latest versions of Flutter.
