@@ -27,7 +27,7 @@
 
 ## 2.0.0-nullsafety
 
-- Migrates the templates to support sound null safety. Details are described in the [Announcing Dart null safety beta](https://medium.com/flutter/announcing-dart-null-safety-beta-4491da22077a) article.
+- Migrates the templates to support sound null safety. Details are described in the [Announcing Dart null safety beta](https://dart.dev/null-safety) article.
 
 ## 1.0.0
 
