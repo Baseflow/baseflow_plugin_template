@@ -48,6 +48,9 @@ jobs:
       - name: Analyze static code
         run: dart analyze
 
+      - name: Run test(s)
+        run: flutter test
+
       - name: Check publish warnings
         run: dart pub publish --dry-run
 

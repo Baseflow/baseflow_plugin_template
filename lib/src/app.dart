@@ -1,6 +1,6 @@
 import 'package:baseflow_plugin_template/src/info_page.dart';
 import 'package:baseflow_plugin_template/src/page.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import 'home.dart';
 
@@ -11,8 +11,9 @@ class BaseflowPluginExample extends StatelessWidget {
   final List<Widget>? appBarActions;
 
   /// [MaterialColor] to be used in the app [ThemeData]
-  final MaterialColor themeMaterialColor =
-      createMaterialColor(const Color.fromRGBO(48, 49, 60, 1));
+  final MaterialColor themeMaterialColor = createMaterialColor(
+    const Color.fromRGBO(48, 49, 60, 1),
+  );
 
   BaseflowPluginExample({
     super.key,
@@ -31,9 +32,9 @@ class BaseflowPluginExample extends StatelessWidget {
       title: 'Baseflow $pluginName',
       theme: ThemeData(
         colorScheme: Theme.of(context).colorScheme.copyWith(
-              secondary: Colors.white60,
-              surface: const Color.fromRGBO(48, 49, 60, 0.8),
-            ),
+          secondary: Colors.white60,
+          surface: const Color.fromRGBO(48, 49, 60, 0.8),
+        ),
         buttonTheme: ButtonThemeData(
           buttonColor: themeMaterialColor.shade500,
           disabledColor: themeMaterialColor.withRed(200),
@@ -46,21 +47,10 @@ class BaseflowPluginExample extends StatelessWidget {
         hintColor: themeMaterialColor.shade500,
         primarySwatch: createMaterialColor(const Color.fromRGBO(48, 49, 60, 1)),
         textTheme: const TextTheme(
-          bodyLarge: TextStyle(
-            color: Colors.white,
-            fontSize: 16,
-            height: 1.3,
-          ),
-          bodyMedium: TextStyle(
-            color: Colors.white,
-            fontSize: 18,
-            height: 1.2,
-          ),
+          bodyLarge: TextStyle(color: Colors.white, fontSize: 16, height: 1.3),
+          bodyMedium: TextStyle(color: Colors.white, fontSize: 18, height: 1.2),
           labelLarge: TextStyle(color: Colors.white),
-          displayLarge: TextStyle(
-            color: Colors.white,
-            fontSize: 18,
-          ),
+          displayLarge: TextStyle(color: Colors.white, fontSize: 18),
         ),
         visualDensity: VisualDensity.adaptivePlatformDensity,
         inputDecorationTheme: const InputDecorationTheme(
